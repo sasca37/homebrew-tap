@@ -1,6 +1,6 @@
 cask "notepadplus" do
-  version "1.0.0"
-  sha256 "47e428e2de1caba605c6f5e5d8bfbc8a358fa73553b02beac4fdd0a46f8beecc"
+  version "1.1.0"
+  sha256 "c6e8f871028b78763149b2718fb6f63c64e6dbb47e2f3fb19ac6bfd76539a19c"
 
   url "https://github.com/sasca37/notepadplus/releases/download/v#{version}/NotepadPlus-#{version}.zip"
   name "NotepadPlus"
